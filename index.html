@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Training Tracker</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <div id="input-stats">
+      <label for="exerciseName">Exercise</label>
+      <input type="text" id='exerciseName'>
+
+      <label for="startWeight">Start Weight</label>
+      <input type="number" value="0" id='startWeight'>
+
+      <label for="startReps">Start Reps</label>
+      <input type="number" value="0" id='startReps'>
+
+      <label for="currentWeight">Current Weight</label>
+      <input type="number" value="0" id='currentWeight'>
+
+      <label for="currentReps">Current Reps</label>
+      <input type="number" value="0" id='currentReps'>
+      
+      <label for="addExercise" onclick='addExercise()'>
+        <img src="./assests/add-button.ico" alt="Add Ico" style="width: 3.5rem">
+      </label>
+      <button type="button" class='addExercise' style='display: none'></button>
+      
+    </div>
+    <ul id="stats"></ul>
+
+    <div id="API-Buttons">
+      <label for="downloadJson" onclick='downloadJson()'>
+        <img src="./assests/download-button.ico" alt="Download Ico" style="width: 3.5rem">
+      </label>
+      <button type="button" class="downloadJson" style="display: none"></button>
+      <label for="jsonInput">
+        <img src="./assests/file-upload.png" alt="Upload Ico" style='width: 5rem'>
+      </label>
+      <input type="file" id='jsonInput' accept='.json' style='display: none'>
+    </div>
+
+    <script src='main.js' defer></script>
+  </body>
+</html>
